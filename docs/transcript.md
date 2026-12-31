@@ -1,6 +1,6 @@
 # Demo video transcript
 
-Everything in the [demo video](demo.mp4) was filmed with this app: the talking, the live filters and the photo. Subtitles are in [demo.srt](demo.srt).
+Everything in the [demo video](https://www.youtube.com/watch?v=mdQY2BEgvSM) was filmed with this app: the talking, the live filters and the photo. Subtitles are in [demo.srt](demo.srt).
 
 | Time | Speech and text on screen |
 |---|---|
