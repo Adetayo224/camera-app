@@ -6,9 +6,9 @@
 
 **A private camera app for the Linux desktop. Photos, video and time lapse, with nothing ever leaving your computer.**
 
-<a href="docs/demo.mp4"><img src="docs/demo.gif" width="720" alt="Switching filters live while recording with the camera app"></a>
+<a href="https://www.youtube.com/watch?v=mdQY2BEgvSM"><img src="docs/demo.gif" width="720" alt="Watch the camera app demo on YouTube"></a>
 
-**[Watch the demo video with sound (1 minute)](docs/demo.mp4)** · [Transcript](docs/transcript.md)
+**[Watch the demo on YouTube (1 minute)](https://www.youtube.com/watch?v=mdQY2BEgvSM)** · [Transcript](docs/transcript.md)
 
 Filmed on a real laptop with this app.
 
