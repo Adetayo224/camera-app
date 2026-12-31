@@ -6,7 +6,11 @@
 
 **A private camera app for the Linux desktop. Photos, video and time lapse, with nothing ever leaving your computer.**
 
-![The camera taking a photo](docs/screenshots/photo.png)
+<a href="docs/demo.mp4"><img src="docs/demo.gif" width="720" alt="Switching filters live while recording with the camera app"></a>
+
+**[Watch the demo video with sound (1 minute)](docs/demo.mp4)** · [Transcript](docs/transcript.md)
+
+Filmed on a real laptop with this app.
 
 </div>
 
@@ -27,8 +31,10 @@
 | **Camera repair tools** | Hardware settings, factory reset, and a plain report of what is wrong |
 
 <p align="center">
+<img src="docs/screenshots/photo.png" width="49%" alt="Taking a photo with guide lines">
 <img src="docs/screenshots/video.png" width="49%" alt="Recording a video">
-<img src="docs/screenshots/filters.png" width="49%" alt="Choosing a filter">
+<img src="docs/screenshots/filters.png" width="49%" alt="Choosing a filter while recording">
+<img src="docs/screenshots/viewer.png" width="49%" alt="Looking at a photo in the gallery">
 </p>
 
 ## Where your files go
