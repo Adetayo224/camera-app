@@ -1,0 +1,67 @@
+1
+00:00:03,749 --> 00:00:07,350
+Hi everyone, my name is Adetayo,
+
+2
+00:00:07,400 --> 00:00:12,099
+and because my camera that I have on my system
+
+3
+00:00:12,099 --> 00:00:16,049
+was not working when I just bought my laptop,
+
+4
+00:00:16,049 --> 00:00:18,449
+so I decided to build one by myself,
+
+5
+00:00:18,449 --> 00:00:20,698
+which makes more sense.
+
+6
+00:00:22,599 --> 00:00:25,799
+And I feel like this makes sense.
+
+7
+00:00:25,799 --> 00:00:28,649
+I can do a lot of settings, you know.
+
+8
+00:00:28,649 --> 00:00:30,299
+I am just going to push on GitHub.
+
+9
+00:00:30,299 --> 00:00:33,549
+Maybe someone else can just find it,
+
+10
+00:00:33,549 --> 00:00:37,549
+and it will be useful and helpful to them also.
+
+11
+00:00:40,166 --> 00:00:42,366
+Set a countdown and get ready
+
+12
+00:00:42,566 --> 00:00:43,399
+Photo saved in Pictures/Camera
+
+13
+00:00:43,899 --> 00:00:47,899
+Look at your photos and videos in the same app
+
+14
+00:00:50,799 --> 00:00:54,399
+The Linux kernel itself blocks the app from going online
+
+15
+00:00:54,400 --> 00:00:58,099
+I think it looks very... it is amazing. It is very nice.
+
+16
+00:00:58,099 --> 00:01:00,500
+So I am going to open source it.
+
+17
+00:01:00,500 --> 00:01:02,479
+Thank you and cheers.
