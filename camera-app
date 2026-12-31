@@ -1,0 +1,11 @@
+#!/bin/sh
+# Starts the camera with the system Python that has GTK support, even when
+# /usr/bin/python3 was switched to another version.
+# -E and -s keep outside Python settings and packages out.
+for py in /usr/bin/python3 /usr/bin/python3.1[0-9]; do
+    if [ -x "$py" ] && "$py" -E -s -c "import gi, numpy" 2>/dev/null; then
+        exec "$py" -E -s "$HOME/.local/share/camera-app/app/main.py" "$@"
+    fi
+done
+echo "camera-app: python3-gi or python3-numpy is missing. Run install.sh again." >&2
+exit 1
